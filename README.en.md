@@ -24,6 +24,8 @@ Either way, the request goes to a Python server on my laptop. The skill gets an 
 
 **I hear ChatGPT through the speaker, and ChatGPT hears me through the laptop mic.** That last part matters if your laptop is in another room. I set the call’s browser stream to 150% volume. Music, games, and notifications keep playing through their usual devices.
 
+![Alice skill or smart home → laptop server → browser extension. Audio flows from the microphone through ChatGPT Voice to the Station.](assets/call-en.png)
+
 ## How ChatGPT hangs up
 
 One piece of the setup lives in my ChatGPT account. I use custom instructions to tell ChatGPT how to talk to me over the speaker and what to say when I ask it to do something. I’ve included [an example in the setup guide](SETUP.md#как-я-настроил-chatgpt-для-колонки).
