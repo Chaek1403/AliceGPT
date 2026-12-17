@@ -1,3 +1,7 @@
+<p align="center"><strong>Русский</strong> · <a href="README.en.md">English</a></p>
+
+![AliceGPT — белый знак ChatGPT в фиолетовом круге Алисы](assets/alicegpt.png)
+
 # AliceGPT
 
 **«Алиса, позвони Ася»**
