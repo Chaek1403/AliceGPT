@@ -1,0 +1,34 @@
+# Runtime data, credentials and browser sessions
+data/
+chrome-profile/
+config.local.*
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*auth.json
+*state.json
+*.log
+*.pid
+*.sqlite*
+*.db
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Editor files and backups
+*~
+*.bak
+*.swp
+*.orig
+.idea/
+.vscode/
+.DS_Store
